@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **SafeMarga (a landslide risk monitoring and alert system)**
 
-- - 🎮 I'm also working on horror game called **Khyah - The Forgotten Tole**
+- 🎮 I'm also working on horror game called **Khyah - The Forgotten Tole**
 
 - 🌱 I’m currently learning **MERN Stack** and **Flutter**
 
