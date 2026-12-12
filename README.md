@@ -7,7 +7,9 @@
 
 - 🔭 I’m currently working on **SafeMarga (a landslide risk monitoring and alert system)**
 
-- 🌱 I’m currently learning **Backend Development**
+- - 🎮 I'm also working on horror game called **Khyah - The Forgotten Tole**
+
+- 🌱 I’m currently learning **MERN Stack** and **Flutter**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Krijal012?tab=repositories](https://github.com/Krijal012?tab=repositories)
 
